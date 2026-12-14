@@ -1,15 +1,21 @@
-'use client';
-
+import Header from './components/Header';
 import HeroSection from './components/HeroSection';
+import ExperienceSection from './components/ExperienceSection';
 import ProjectsSection from './components/ProjectsSection';
+import BackgroundSections from './components/BackgroundSections';
 import ContactSection from './components/ContactSection';
 
-export default function FullStackPortfolio() {
+export default function Portfolio() {
 	return (
-		<main className="min-h-screen bg-gradient-to-b from-gray-950 to-black text-white">
-			<HeroSection />
-			<ProjectsSection />
-			<ContactSection />
-		</main>
+		<>
+			<Header />
+			<main id="top">
+				<HeroSection />
+				<ExperienceSection />
+				<ProjectsSection />
+				<BackgroundSections />
+				<ContactSection />
+			</main>
+		</>
 	);
 }
